@@ -64,14 +64,6 @@ def addAnTask(description,fileName) :
         json.dump(data,file,indent=4)      
 
 
-# In[4]:
-
-
-def listTaskWithPD(filename):
-    dataset = pd.read_json(filename)
-    print(dataset)
-
-
 # In[16]:
 
 
